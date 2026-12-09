@@ -1,8 +1,7 @@
-# [Your Name] 
-[One or two sentences: what you are studying at RCC, and what 
-you want to do with GIS. Write it for a stranger, not for me.] --- 
-## [Map 1 title: what the map shows, not "Lab 3"] 
-![Short description of the map for screen readers](images/yourfile.png) 
+# [Jamie Jacklin] 
+[My journey into geospatial technology truly began after attending the 2026 Esri User Conference in San Diego. It was there that I discovered a profound parallel between building financial ledgers and building maps: both systems exist to structure complex backend data and translate it into a clear, actionable visual story. I have been attending Riverside City College off-and-on for 25 years and I am a perpetual student. I have been a Riverside County Employee for 18 years, two years ago I accepted a promotion at the Transportation Land Management Agency two years ago. I attended the 2026 E.S.R.I. conference in San Diego, and became interested in G.I.S. My background is in financial reporting and enjoyed maintaining different databases and learning how they worked together. In learning about the G.I.S., I am interested in the similarities in building financials and maps to convey information.] --- 
+## [Enrich Redlining: Historical Redlining in Atlanta] 
+![Between 1935 and 1940, the Home Owners' Loan Corporation (HOLC) created maps that graded neighborhoods in Atlanta, Georgia, from "Best" to "Hazardous" based on perceived lending risk.s](images/yourfile.png) 
 *Interactive version, live as of [Month Year]: [paste public link]* 
 *(Delete this line if your map is not a web app.)* 
 **Question:** [What geographic question does this map answer?] 
