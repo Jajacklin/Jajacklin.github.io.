@@ -13,8 +13,9 @@ tools. Someone should be able to follow this.]
 method, color scheme, projection, what you labeled, what you left out.] 
 **A limitation of this map:** [What this map cannot tell the reader. 
 Be honest. Every map has one.] --- --6-- 
-## [Map 2 title] 
-![Short description of the map](images/yourotherfile.png) 
+
+## [Covid19 Case Rates: 2020 New York City by Zip Code] 
+![This map shows COVID-19 case rates by ZIP code in New York City during 2020, highlighting differences in infection rates across neighborhoods.](images/yourotherfile.png) 
 **Question:** 
 **Data:** 
 **Method:** 
