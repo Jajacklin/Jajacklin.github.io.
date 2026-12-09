@@ -4,6 +4,7 @@
 
 ## [Enrich Redlining: Historical Redlining in Atlanta] 
 ![Between 1935 and 1940, the Home Owners' Loan Corporation (HOLC) created maps that graded neighborhoods in Atlanta, Georgia, from "Best" to "Hazardous" based on perceived lending risk.s](images/Covid19 Case Rates by Zip Code, New York City, 2020.png) 
+
 *Interactive version, live as of [Month Year]: [paste public link]* 
 *(Delete this line if your map is not a web app.)* 
 **Question:** [What geographic question does this map answer?] 
